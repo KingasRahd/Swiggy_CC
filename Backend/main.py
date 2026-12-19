@@ -5,6 +5,8 @@ import json
 import secrets
 import uuid
 import os
+from urllib.parse import quote
+from urllib.request import Request, urlopen
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -22,11 +24,34 @@ if frontend_origin:
     allowed_origins.append(frontend_origin)
 app.add_middleware(CORSMiddleware, allow_origins=allowed_origins, allow_origin_regex=r"https://.*\.vercel\.app", allow_methods=["*"], allow_headers=["*"])
 
+KV_URL = os.getenv("KV_REST_API_URL") or os.getenv("UPSTASH_REDIS_REST_URL")
+KV_TOKEN = os.getenv("KV_REST_API_TOKEN") or os.getenv("UPSTASH_REDIS_REST_TOKEN")
+PERSISTED_FILES = {"users.json", "orders.json"}
+
+def kv_key(name: str) -> str:
+    return f"campus-kitchen:{name}"
+
+def kv_request(path: str):
+    if not KV_URL or not KV_TOKEN:
+        raise RuntimeError("Vercel KV is required for deployed user and order storage")
+    request = Request(f"{KV_URL.rstrip('/')}/{path}", headers={"Authorization": f"Bearer {KV_TOKEN}"})
+    with urlopen(request, timeout=10) as response:
+        return json.load(response).get("result")
+
 def read_data(name: str):
+    if name in PERSISTED_FILES and KV_URL and KV_TOKEN:
+        value = kv_request(f"get/{quote(kv_key(name), safe='')}")
+        return json.loads(value) if value else []
     with (DATA_DIR / name).open("r", encoding="utf-8") as file:
         return json.load(file)
 
 def write_data(name: str, data):
+    if name in PERSISTED_FILES and KV_URL and KV_TOKEN:
+        serialized = quote(json.dumps(data, default=str), safe="")
+        kv_request(f"set/{quote(kv_key(name), safe='')}/{serialized}")
+        return
+    if os.getenv("VERCEL") and name in PERSISTED_FILES:
+        raise HTTPException(503, "Persistent storage is not configured")
     with (DATA_DIR / name).open("w", encoding="utf-8") as file:
         json.dump(data, file, indent=2, default=str)
 
@@ -45,21 +70,25 @@ def verify_password(password: str, encoded: str) -> bool:
         return False
 
 @app.get("/kitchen")
+@app.get("/api/kitchen")
 def get_kitchens(): return read_data("kitchens.json")
 
 @app.get("/kitchen/{kitchen_id}")
+@app.get("/api/kitchen/{kitchen_id}")
 def get_kitchen_by_id(kitchen_id: str):
     kitchen = next((x for x in read_data("kitchens.json") if x["id"] == kitchen_id), None)
     if not kitchen: raise HTTPException(404, "Kitchen not found")
     return kitchen
 
 @app.get("/kitchen/{kitchen_id}/menu")
+@app.get("/api/kitchen/{kitchen_id}/menu")
 def get_kitchen_menu(kitchen_id: str):
     menu = next((x for x in read_data("menu.json") if x["kitchen_id"] == kitchen_id), None)
     if not menu: raise HTTPException(404, "Menu not found")
     return menu
 
 @app.post("/order")
+@app.post("/api/order")
 def order(order: OrderCreate):
     if order.delivery_date != date.today() + timedelta(days=1):
         raise HTTPException(422, "Campus Kitchen orders can only be placed for tomorrow")
@@ -70,9 +99,11 @@ def order(order: OrderCreate):
     return new_order.order_id
 
 @app.post("/payment")
+@app.post("/api/payment")
 def payment_processing(): return uuid.uuid4().hex[:8]
 
 @app.post("/sign-up", status_code=201)
+@app.post("/api/sign-up", status_code=201)
 def sign_up(credentials: Sign_up):
     users = read_data("users.json")
     if any(x["email"].lower() == credentials.email.lower() for x in users):
@@ -85,6 +116,7 @@ def sign_up(credentials: Sign_up):
     return {"user_id": user.user_id, "name": user.name, "email": str(user.email)}
 
 @app.post("/login")
+@app.post("/api/login")
 def login(credentials: Sign_up):
     user = next((x for x in read_data("users.json") if x["email"].lower() == credentials.email.lower()), None)
     if user and verify_password(credentials.password, user.get("password_hash", "")):
@@ -93,6 +125,7 @@ def login(credentials: Sign_up):
 
 
 @app.post('/past_orders')
+@app.post('/api/past_orders')
 def past_orders(request: UserReference):
     # Returns this user's orders, where each order already nests kitchens and food items.
     # The client can therefore present them date-wise, kitchen-wise, then item-wise.

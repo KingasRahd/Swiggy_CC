@@ -1,19 +1,17 @@
-# Deployment
+# Vercel deployment
 
-## Backend — Render
+Deploy this repository as one Vercel project from the repository root:
 
-The repository includes `render.yaml`. Create a new Blueprint in Render from this GitHub repository and set `FRONTEND_ORIGIN` to the Vercel production URL after the frontend has been deployed.
+- The React/Vite frontend builds from `Frontend`.
+- The FastAPI backend is a Vercel Python function served at `/api`.
 
-The service serves the API from `Backend` and exposes its health check at `/kitchen`.
+## One-time Vercel configuration
 
-## Frontend — Vercel
+1. Import the GitHub repository in Vercel with the **Root Directory left as the repository root**.
+2. Add a Vercel KV storage integration to the project.
+3. Confirm it provides `KV_REST_API_URL` and `KV_REST_API_TOKEN`.
+4. Deploy.
 
-Import this GitHub repository into Vercel and set the **Root Directory** to `Frontend`.
+Production uses the same deployment origin for the API, via `/api`. No public backend URL or `VITE_API_URL` deployment variable is required.
 
-Set the Vercel environment variable below for Production, Preview, and Development, using the deployed Render URL:
-
-```text
-VITE_API_URL=https://your-render-service.onrender.com
-```
-
-Redeploy the Vercel project after setting the variable. Then use the deployed Vercel URL as Render's `FRONTEND_ORIGIN` value.
+For local development, `Frontend/.env` points to `http://localhost:8000/api`.
