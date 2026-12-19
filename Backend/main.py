@@ -1,82 +1,95 @@
-from fastapi import FastAPI
+import base64
+import hashlib
+import hmac
 import json
+import secrets
 import uuid
-from classes import OrderCreate,Order,Sign_up
+from datetime import date, timedelta
+from pathlib import Path
 
-app=FastAPI()
+from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from classes import Order, OrderCreate, Sign_up, User, UserReference
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "Data"
+ITERATIONS = 600_000
+app = FastAPI(title="Campus Kitchen API")
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5713", "http://127.0.0.1:5713", "http://localhost:5173", "http://127.0.0.1:5173"], allow_methods=["*"], allow_headers=["*"])
+
+def read_data(name: str):
+    with (DATA_DIR / name).open("r", encoding="utf-8") as file:
+        return json.load(file)
+
+def write_data(name: str, data):
+    with (DATA_DIR / name).open("w", encoding="utf-8") as file:
+        json.dump(data, file, indent=2, default=str)
+
+def hash_password(password: str) -> str:
+    salt = secrets.token_bytes(16)
+    digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, ITERATIONS)
+    return "pbkdf2_sha256${}${}${}".format(ITERATIONS, base64.b64encode(salt).decode(), base64.b64encode(digest).decode())
+
+def verify_password(password: str, encoded: str) -> bool:
+    try:
+        algorithm, iterations, salt, expected = encoded.split("$")
+        if algorithm != "pbkdf2_sha256": return False
+        actual = hashlib.pbkdf2_hmac("sha256", password.encode(), base64.b64decode(salt), int(iterations))
+        return hmac.compare_digest(actual, base64.b64decode(expected))
+    except (ValueError, TypeError):
+        return False
 
 @app.get("/kitchen")
-def get_kitchens():
-    with open('Data/kitchens.json','r') as file:
-        data=json.load(file)
-    return data
+def get_kitchens(): return read_data("kitchens.json")
 
-@app.get('/kitchen/{id}')
-def get_kitchen_by_id(kitchen_id):
-    with open('Data/kitchens.json','r') as file:
-            data=json.load(file)
-    for i in data:
-        if i['id']==kitchen_id:
-            return i
+@app.get("/kitchen/{kitchen_id}")
+def get_kitchen_by_id(kitchen_id: str):
+    kitchen = next((x for x in read_data("kitchens.json") if x["id"] == kitchen_id), None)
+    if not kitchen: raise HTTPException(404, "Kitchen not found")
+    return kitchen
 
-@app.get('/kitchen/{id}/menu')
-def get_kitchen_menu(kitchen_id):
-    with open('Data/menu.json','r') as file:
-                data=json.load(file)
-    for i in data:
-        if i['kitchen_id']==kitchen_id:
-            return i
+@app.get("/kitchen/{kitchen_id}/menu")
+def get_kitchen_menu(kitchen_id: str):
+    menu = next((x for x in read_data("menu.json") if x["kitchen_id"] == kitchen_id), None)
+    if not menu: raise HTTPException(404, "Menu not found")
+    return menu
 
-@app.post('/order')
-def order(order:OrderCreate):
-    # order id genrated here
-    order_id=uuid.uuid4().hex[:8]
-    new_order=Order(
-         **order.model_dump(),
-         order_id=order_id,
-         order_status='CONFIRMED'
-    )
+@app.post("/order")
+def order(order: OrderCreate):
+    if order.delivery_date != date.today() + timedelta(days=1):
+        raise HTTPException(422, "Campus Kitchen orders can only be placed for tomorrow")
+    new_order = Order(**order.model_dump(), order_id=uuid.uuid4().hex[:8])
+    orders = read_data("orders.json")
+    orders.append(new_order.model_dump(mode="json"))
+    write_data("orders.json", orders)
+    return new_order.order_id
 
-    with open("Data/orders.json", "r") as f:
-        orders=json.load(f)
+@app.post("/payment")
+def payment_processing(): return uuid.uuid4().hex[:8]
 
-    orders.append(new_order.model_dump(mode='json'))
+@app.post("/sign-up", status_code=201)
+def sign_up(credentials: Sign_up):
+    users = read_data("users.json")
+    if any(x["email"].lower() == credentials.email.lower() for x in users):
+        raise HTTPException(409, "An account already exists for this email")
+    if not credentials.name or not credentials.name.strip():
+        raise HTTPException(422, "Name is required")
+    user = User(name=credentials.name.strip(), email=credentials.email, password_hash=hash_password(credentials.password), user_id=uuid.uuid4().hex[:8])
+    users.append(user.model_dump(mode="json"))
+    write_data("users.json", users)
+    return {"user_id": user.user_id, "name": user.name, "email": str(user.email)}
 
-    with open("Data/orders.json", "w") as f:
-        json.dumps(orders,f,indent=4)
+@app.post("/login")
+def login(credentials: Sign_up):
+    user = next((x for x in read_data("users.json") if x["email"].lower() == credentials.email.lower()), None)
+    if user and verify_password(credentials.password, user.get("password_hash", "")):
+        return {"user_id": user["user_id"], "name": user.get("name") or user["email"].split("@")[0], "email": user["email"]}
+    raise HTTPException(401, "Incorrect email or password")
 
-    return order_id
 
-@app.post('/payment')
-def payment_processing():
-    # payment id generated here
-    payment_id=uuid.uuid4().hex[:8]
-    return payment_id
-
-@app.post('/sign-up')
-def sign_up(credentials:Sign_up):
-    user_id=uuid.uuid4().hex[:8]
-    new_user=Order(
-            **credentials.model_dump(),
-            user_id=user_id
-    )
-
-    with open("Data/users.json", "r") as f:
-        users=json.load(f)
-
-    users.append(new_user.model_dump(mode='json'))
-
-    with open("Data/users.json", "w") as f:
-        json.dumps(users,f,indent=4)
-
-@app.get('/login')
-def login(credentials:Sign_up):
-    with open("Data/users.json", "r") as f:
-            users=json.load(f)
-
-    user_id=next((user['user_id'] for user in users if user['email']==credentials.email and user['password']==credentials.password),
-                 None)
-
-    if user_id:
-         return user_id
-    return 'User not registered'
+@app.post('/past_orders')
+def past_orders(request: UserReference):
+    # Returns this user's orders, where each order already nests kitchens and food items.
+    # The client can therefore present them date-wise, kitchen-wise, then item-wise.
+    orders = [order for order in read_data("orders.json") if order["user_id"] == request.user_id]
+    return sorted(orders, key=lambda order: order["created_at"], reverse=True)

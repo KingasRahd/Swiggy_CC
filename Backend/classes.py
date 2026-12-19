@@ -1,10 +1,7 @@
-
-from pydantic import BaseModel, Field, EmailStr
-from typing import Literal
 from datetime import date, datetime
+from typing import Literal
 
-
-
+from pydantic import BaseModel, EmailStr, Field
 
 
 class OrderItem(BaseModel):
@@ -26,29 +23,29 @@ class OrderCreate(BaseModel):
     user_id: str
     payment_id: str
     delivery_date: date
-    kitchens: list[KitchenOrder]
+    kitchens: list[KitchenOrder] = Field(min_length=1)
     total_amount: float = Field(ge=0)
 
 
-class Order(BaseModel):
+class Order(OrderCreate):
     order_id: str
-    user_id: str
-    payment_id: str
-    delivery_date: date
-    kitchens: list[KitchenOrder]
-    total_amount: float = Field(ge=0)
-    order_status: Literal[
-        "CONFIRMED", "PREPARING", "OUT_FOR_DELIVERY",
-        "DELIVERED", "CANCELLED"
-    ] = "CONFIRMED"
+    order_status: Literal["CONFIRMED", "PREPARING", "OUT_FOR_DELIVERY", "DELIVERED", "CANCELLED"] = "CONFIRMED"
     payment_status: Literal["SUCCESS"] = "SUCCESS"
     created_at: datetime = Field(default_factory=datetime.now)
 
+
 class Sign_up(BaseModel):
+    name: str | None = Field(default=None, min_length=2, max_length=80)
     email: EmailStr
-    password: str
+    password: str = Field(min_length=8)
+
 
 class User(BaseModel):
+    name: str
     email: EmailStr
-    password: str
-    user_id:str
+    password_hash: str
+    user_id: str
+
+
+class UserReference(BaseModel):
+    user_id: str
