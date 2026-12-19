@@ -7,71 +7,281 @@
       {
         "day": "Monday",
         "items": [
-          {"id": "M001", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M002", "name": "Chicken Curry", "price": 120, "category": "Main Course", "vegetarian": false},
-          {"id": "M003", "name": "Dal Tadka", "price": 35, "category": "Side Dish", "vegetarian": true},
-          {"id": "M004", "name": "Aloo Bhujia", "price": 40, "category": "Side Dish", "vegetarian": true},
-          {"id": "M005", "name": "Gulab Jamun (2 pcs)", "price": 30, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M001",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M002",
+            "name": "Chicken Curry",
+            "price": 120,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M003",
+            "name": "Dal Tadka",
+            "price": 35,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M004",
+            "name": "Aloo Bhujia",
+            "price": 40,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M005",
+            "name": "Gulab Jamun (2 pcs)",
+            "price": 30,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Tuesday",
         "items": [
-          {"id": "M006", "name": "Jeera Rice", "price": 45, "category": "Main Course", "vegetarian": true},
-          {"id": "M007", "name": "Paneer Butter Masala", "price": 110, "category": "Main Course", "vegetarian": true},
-          {"id": "M008", "name": "Dal Fry", "price": 40, "category": "Side Dish", "vegetarian": true},
-          {"id": "M009", "name": "Butter Roti (2 pcs)", "price": 25, "category": "Bread", "vegetarian": true},
-          {"id": "M010", "name": "Boondi Raita", "price": 30, "category": "Side Dish", "vegetarian": true}
+          {
+            "id": "M006",
+            "name": "Jeera Rice",
+            "price": 45,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M007",
+            "name": "Paneer Butter Masala",
+            "price": 110,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M008",
+            "name": "Dal Fry",
+            "price": 40,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M009",
+            "name": "Butter Roti (2 pcs)",
+            "price": 25,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M010",
+            "name": "Boondi Raita",
+            "price": 30,
+            "category": "Side Dish",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Wednesday",
         "items": [
-          {"id": "M011", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M012", "name": "Egg Curry", "price": 85, "category": "Main Course", "vegetarian": false},
-          {"id": "M013", "name": "Masoor Dal", "price": 35, "category": "Side Dish", "vegetarian": true},
-          {"id": "M014", "name": "Mixed Vegetable Sabzi", "price": 50, "category": "Side Dish", "vegetarian": true},
-          {"id": "M015", "name": "Papad (2 pcs)", "price": 15, "category": "Extras", "vegetarian": true}
+          {
+            "id": "M011",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M012",
+            "name": "Egg Curry",
+            "price": 85,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M013",
+            "name": "Masoor Dal",
+            "price": 35,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M014",
+            "name": "Mixed Vegetable Sabzi",
+            "price": 50,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M015",
+            "name": "Papad (2 pcs)",
+            "price": 15,
+            "category": "Extras",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Thursday",
         "items": [
-          {"id": "M016", "name": "Veg Pulao", "price": 70, "category": "Main Course", "vegetarian": true},
-          {"id": "M017", "name": "Chicken Masala", "price": 130, "category": "Main Course", "vegetarian": false},
-          {"id": "M018", "name": "Plain Curd", "price": 25, "category": "Side Dish", "vegetarian": true},
-          {"id": "M019", "name": "Butter Roti (2 pcs)", "price": 25, "category": "Bread", "vegetarian": true},
-          {"id": "M020", "name": "Carrot Halwa", "price": 40, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M016",
+            "name": "Veg Pulao",
+            "price": 70,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M017",
+            "name": "Chicken Masala",
+            "price": 130,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M018",
+            "name": "Plain Curd",
+            "price": 25,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M019",
+            "name": "Butter Roti (2 pcs)",
+            "price": 25,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M020",
+            "name": "Carrot Halwa",
+            "price": 40,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Friday",
         "items": [
-          {"id": "M021", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M022", "name": "Fish Curry", "price": 120, "category": "Main Course", "vegetarian": false},
-          {"id": "M023", "name": "Chana Dal", "price": 40, "category": "Side Dish", "vegetarian": true},
-          {"id": "M024", "name": "Aloo Gobi", "price": 50, "category": "Side Dish", "vegetarian": true},
-          {"id": "M025", "name": "Rasgulla (2 pcs)", "price": 30, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M021",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M022",
+            "name": "Fish Curry",
+            "price": 120,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M023",
+            "name": "Chana Dal",
+            "price": 40,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M024",
+            "name": "Aloo Gobi",
+            "price": 50,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M025",
+            "name": "Rasgulla (2 pcs)",
+            "price": 30,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Saturday",
         "items": [
-          {"id": "M026", "name": "Chicken Biryani", "price": 150, "category": "Main Course", "vegetarian": false},
-          {"id": "M027", "name": "Veg Biryani", "price": 100, "category": "Main Course", "vegetarian": true},
-          {"id": "M028", "name": "Raita", "price": 30, "category": "Side Dish", "vegetarian": true},
-          {"id": "M029", "name": "Chicken 65", "price": 90, "category": "Starter", "vegetarian": false},
-          {"id": "M030", "name": "Gulab Jamun (2 pcs)", "price": 30, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M026",
+            "name": "Chicken Biryani",
+            "price": 150,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M027",
+            "name": "Veg Biryani",
+            "price": 100,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M028",
+            "name": "Raita",
+            "price": 30,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M029",
+            "name": "Chicken 65",
+            "price": 90,
+            "category": "Starter",
+            "vegetarian": false
+          },
+          {
+            "id": "M030",
+            "name": "Gulab Jamun (2 pcs)",
+            "price": 30,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Sunday",
         "items": [
-          {"id": "M031", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M032", "name": "Mutton Curry", "price": 160, "category": "Main Course", "vegetarian": false},
-          {"id": "M033", "name": "Dal Makhani", "price": 55, "category": "Side Dish", "vegetarian": true},
-          {"id": "M034", "name": "Paneer Bhurji", "price": 80, "category": "Side Dish", "vegetarian": true},
-          {"id": "M035", "name": "Kheer", "price": 35, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M031",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M032",
+            "name": "Mutton Curry",
+            "price": 160,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M033",
+            "name": "Dal Makhani",
+            "price": 55,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M034",
+            "name": "Paneer Bhurji",
+            "price": 80,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M035",
+            "name": "Kheer",
+            "price": 35,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       }
     ]
@@ -83,223 +293,853 @@
       {
         "day": "Monday",
         "items": [
-          {"id": "M036", "name": "Chapati (4 pcs)", "price": 30, "category": "Bread", "vegetarian": true},
-          {"id": "M037", "name": "Rajma Masala", "price": 75, "category": "Main Course", "vegetarian": true},
-          {"id": "M038", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M039", "name": "Cucumber Salad", "price": 25, "category": "Side Dish", "vegetarian": true},
-          {"id": "M040", "name": "Plain Curd", "price": 25, "category": "Side Dish", "vegetarian": true}
+          {
+            "id": "M036",
+            "name": "Chapati (4 pcs)",
+            "price": 30,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M037",
+            "name": "Rajma Masala",
+            "price": 75,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M038",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M039",
+            "name": "Cucumber Salad",
+            "price": 25,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M040",
+            "name": "Plain Curd",
+            "price": 25,
+            "category": "Side Dish",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Tuesday",
         "items": [
-          {"id": "M041", "name": "Luchi (4 pcs)", "price": 40, "category": "Bread", "vegetarian": true},
-          {"id": "M042", "name": "Aloo Dum", "price": 65, "category": "Main Course", "vegetarian": true},
-          {"id": "M043", "name": "Cholar Dal", "price": 45, "category": "Side Dish", "vegetarian": true},
-          {"id": "M044", "name": "Begun Bhaja", "price": 35, "category": "Side Dish", "vegetarian": true},
-          {"id": "M045", "name": "Rosogolla (2 pcs)", "price": 30, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M041",
+            "name": "Luchi (4 pcs)",
+            "price": 40,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M042",
+            "name": "Aloo Dum",
+            "price": 65,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M043",
+            "name": "Cholar Dal",
+            "price": 45,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M044",
+            "name": "Begun Bhaja",
+            "price": 35,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M045",
+            "name": "Rosogolla (2 pcs)",
+            "price": 30,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Wednesday",
         "items": [
-          {"id": "M046", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M047", "name": "Bengali Chicken Curry", "price": 125, "category": "Main Course", "vegetarian": false},
-          {"id": "M048", "name": "Moong Dal", "price": 40, "category": "Side Dish", "vegetarian": true},
-          {"id": "M049", "name": "Aloo Posto", "price": 55, "category": "Side Dish", "vegetarian": true},
-          {"id": "M050", "name": "Papad (2 pcs)", "price": 15, "category": "Extras", "vegetarian": true}
+          {
+            "id": "M046",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M047",
+            "name": "Bengali Chicken Curry",
+            "price": 125,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M048",
+            "name": "Moong Dal",
+            "price": 40,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M049",
+            "name": "Aloo Posto",
+            "price": 55,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M050",
+            "name": "Papad (2 pcs)",
+            "price": 15,
+            "category": "Extras",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Thursday",
         "items": [
-          {"id": "M051", "name": "Vegetable Khichdi", "price": 80, "category": "Main Course", "vegetarian": true},
-          {"id": "M052", "name": "Begun Bhaja", "price": 35, "category": "Side Dish", "vegetarian": true},
-          {"id": "M053", "name": "Tomato Chutney", "price": 25, "category": "Side Dish", "vegetarian": true},
-          {"id": "M054", "name": "Papad (2 pcs)", "price": 15, "category": "Extras", "vegetarian": true},
-          {"id": "M055", "name": "Payesh", "price": 40, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M051",
+            "name": "Vegetable Khichdi",
+            "price": 80,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M052",
+            "name": "Begun Bhaja",
+            "price": 35,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M053",
+            "name": "Tomato Chutney",
+            "price": 25,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M054",
+            "name": "Papad (2 pcs)",
+            "price": 15,
+            "category": "Extras",
+            "vegetarian": true
+          },
+          {
+            "id": "M055",
+            "name": "Payesh",
+            "price": 40,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Friday",
         "items": [
-          {"id": "M056", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M057", "name": "Fish Curry (Rohu)", "price": 130, "category": "Main Course", "vegetarian": false},
-          {"id": "M058", "name": "Masoor Dal", "price": 35, "category": "Side Dish", "vegetarian": true},
-          {"id": "M059", "name": "Potato Fry", "price": 35, "category": "Side Dish", "vegetarian": true},
-          {"id": "M060", "name": "Green Salad", "price": 25, "category": "Side Dish", "vegetarian": true}
+          {
+            "id": "M056",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M057",
+            "name": "Fish Curry (Rohu)",
+            "price": 130,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M058",
+            "name": "Masoor Dal",
+            "price": 35,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M059",
+            "name": "Potato Fry",
+            "price": 35,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M060",
+            "name": "Green Salad",
+            "price": 25,
+            "category": "Side Dish",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Saturday",
         "items": [
-          {"id": "M061", "name": "Veg Fried Rice", "price": 80, "category": "Main Course", "vegetarian": true},
-          {"id": "M062", "name": "Chilli Chicken", "price": 130, "category": "Main Course", "vegetarian": false},
-          {"id": "M063", "name": "Paneer Chilli", "price": 100, "category": "Starter", "vegetarian": true},
-          {"id": "M064", "name": "Manchurian Gravy", "price": 65, "category": "Side Dish", "vegetarian": true},
-          {"id": "M065", "name": "Vanilla Custard", "price": 35, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M061",
+            "name": "Veg Fried Rice",
+            "price": 80,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M062",
+            "name": "Chilli Chicken",
+            "price": 130,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M063",
+            "name": "Paneer Chilli",
+            "price": 100,
+            "category": "Starter",
+            "vegetarian": true
+          },
+          {
+            "id": "M064",
+            "name": "Manchurian Gravy",
+            "price": 65,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M065",
+            "name": "Vanilla Custard",
+            "price": 35,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Sunday",
         "items": [
-          {"id": "M066", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M067", "name": "Mutton Kosha", "price": 170, "category": "Main Course", "vegetarian": false},
-          {"id": "M068", "name": "Shukto", "price": 50, "category": "Side Dish", "vegetarian": true},
-          {"id": "M069", "name": "Moong Dal", "price": 40, "category": "Side Dish", "vegetarian": true},
-          {"id": "M070", "name": "Mishti Doi", "price": 35, "category": "Dessert", "vegetarian": true}
-        ]
-      }
-    ]
-  },
-  {
-    "kitchen_id": "K002",
-    "kitchen_name": "Sagar ka Kotha",
-    "menu": [
-      {
-        "day": "Monday",
-        "items": [
-          {"id": "M036", "name": "Jeera Rice", "price": 45, "category": "Main Course", "vegetarian": true},
-          {"id": "M037", "name": "Punjabi Chole", "price": 80, "category": "Main Course", "vegetarian": true},
-          {"id": "M038", "name": "Dal Makhani", "price": 65, "category": "Side Dish", "vegetarian": true},
-          {"id": "M039", "name": "Butter Naan (2 pcs)", "price": 40, "category": "Bread", "vegetarian": true},
-          {"id": "M040", "name": "Lassi", "price": 35, "category": "Beverage", "vegetarian": true}
-        ]
-      },
-      {
-        "day": "Tuesday",
-        "items": [
-          {"id": "M041", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M042", "name": "Shahi Paneer", "price": 120, "category": "Main Course", "vegetarian": true},
-          {"id": "M043", "name": "Dal Tadka", "price": 45, "category": "Side Dish", "vegetarian": true},
-          {"id": "M044", "name": "Tandoori Roti (2 pcs)", "price": 30, "category": "Bread", "vegetarian": true},
-          {"id": "M045", "name": "Boondi Raita", "price": 30, "category": "Side Dish", "vegetarian": true}
-        ]
-      },
-      {
-        "day": "Wednesday",
-        "items": [
-          {"id": "M046", "name": "Veg Pulao", "price": 70, "category": "Main Course", "vegetarian": true},
-          {"id": "M047", "name": "Butter Chicken", "price": 150, "category": "Main Course", "vegetarian": false},
-          {"id": "M048", "name": "Aloo Jeera", "price": 50, "category": "Side Dish", "vegetarian": true},
-          {"id": "M049", "name": "Plain Paratha (2 pcs)", "price": 35, "category": "Bread", "vegetarian": true},
-          {"id": "M050", "name": "Gulab Jamun (2 pcs)", "price": 30, "category": "Dessert", "vegetarian": true}
-        ]
-      },
-      {
-        "day": "Thursday",
-        "items": [
-          {"id": "M051", "name": "Peas Pulao", "price": 65, "category": "Main Course", "vegetarian": true},
-          {"id": "M052", "name": "Kadai Paneer", "price": 115, "category": "Main Course", "vegetarian": true},
-          {"id": "M053", "name": "Punjabi Kadhi", "price": 55, "category": "Side Dish", "vegetarian": true},
-          {"id": "M054", "name": "Butter Roti (2 pcs)", "price": 30, "category": "Bread", "vegetarian": true},
-          {"id": "M055", "name": "Onion Salad", "price": 20, "category": "Extras", "vegetarian": true}
-        ]
-      },
-      {
-        "day": "Friday",
-        "items": [
-          {"id": "M056", "name": "Steamed Rice", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M057", "name": "Chicken Curry", "price": 130, "category": "Main Course", "vegetarian": false},
-          {"id": "M058", "name": "Rajma Masala", "price": 70, "category": "Side Dish", "vegetarian": true},
-          {"id": "M059", "name": "Lachha Paratha (2 pcs)", "price": 45, "category": "Bread", "vegetarian": true},
-          {"id": "M060", "name": "Rice Kheer", "price": 35, "category": "Dessert", "vegetarian": true}
-        ]
-      },
-      {
-        "day": "Saturday",
-        "items": [
-          {"id": "M061", "name": "Chicken Biryani", "price": 160, "category": "Main Course", "vegetarian": false},
-          {"id": "M062", "name": "Paneer Biryani", "price": 120, "category": "Main Course", "vegetarian": true},
-          {"id": "M063", "name": "Mint Raita", "price": 30, "category": "Side Dish", "vegetarian": true},
-          {"id": "M064", "name": "Chicken Tikka (4 pcs)", "price": 110, "category": "Starter", "vegetarian": false},
-          {"id": "M065", "name": "Phirni", "price": 40, "category": "Dessert", "vegetarian": true}
-        ]
-      },
-      {
-        "day": "Sunday",
-        "items": [
-          {"id": "M066", "name": "Veg Fried Rice", "price": 75, "category": "Main Course", "vegetarian": true},
-          {"id": "M067", "name": "Mutton Rogan Josh", "price": 180, "category": "Main Course", "vegetarian": false},
-          {"id": "M068", "name": "Dal Panchmel", "price": 65, "category": "Side Dish", "vegetarian": true},
-          {"id": "M069", "name": "Garlic Naan (2 pcs)", "price": 50, "category": "Bread", "vegetarian": true},
-          {"id": "M070", "name": "Rasgulla (2 pcs)", "price": 30, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M066",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M067",
+            "name": "Mutton Kosha",
+            "price": 170,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M068",
+            "name": "Shukto",
+            "price": 50,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M069",
+            "name": "Moong Dal",
+            "price": 40,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M070",
+            "name": "Mishti Doi",
+            "price": 35,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       }
     ]
   },
   {
     "kitchen_id": "K003",
-    "kitchen_name": "South Spice Kitchen",
+    "kitchen_name": "Sagar ka Kotha",
     "menu": [
       {
         "day": "Monday",
         "items": [
-          {"id": "M071", "name": "Plain Dosa", "price": 50, "category": "Main Course", "vegetarian": true},
-          {"id": "M072", "name": "Idli (3 pcs)", "price": 40, "category": "Main Course", "vegetarian": true},
-          {"id": "M073", "name": "Sambar", "price": 30, "category": "Side Dish", "vegetarian": true},
-          {"id": "M074", "name": "Coconut Chutney", "price": 20, "category": "Side Dish", "vegetarian": true},
-          {"id": "M075", "name": "Filter Coffee", "price": 25, "category": "Beverage", "vegetarian": true}
+          {
+            "id": "M106",
+            "name": "Jeera Rice",
+            "price": 45,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M107",
+            "name": "Punjabi Chole",
+            "price": 80,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M108",
+            "name": "Dal Makhani",
+            "price": 65,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M109",
+            "name": "Butter Naan (2 pcs)",
+            "price": 40,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M110",
+            "name": "Lassi",
+            "price": 35,
+            "category": "Beverage",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Tuesday",
         "items": [
-          {"id": "M076", "name": "Masala Dosa", "price": 70, "category": "Main Course", "vegetarian": true},
-          {"id": "M077", "name": "Medu Vada (2 pcs)", "price": 40, "category": "Starter", "vegetarian": true},
-          {"id": "M078", "name": "Lemon Rice", "price": 60, "category": "Main Course", "vegetarian": true},
-          {"id": "M079", "name": "Tomato Chutney", "price": 20, "category": "Side Dish", "vegetarian": true},
-          {"id": "M080", "name": "Buttermilk", "price": 25, "category": "Beverage", "vegetarian": true}
+          {
+            "id": "M111",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M112",
+            "name": "Shahi Paneer",
+            "price": 120,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M113",
+            "name": "Dal Tadka",
+            "price": 45,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M114",
+            "name": "Tandoori Roti (2 pcs)",
+            "price": 30,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M115",
+            "name": "Boondi Raita",
+            "price": 30,
+            "category": "Side Dish",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Wednesday",
         "items": [
-          {"id": "M081", "name": "Onion Uttapam", "price": 65, "category": "Main Course", "vegetarian": true},
-          {"id": "M082", "name": "Curd Rice", "price": 55, "category": "Main Course", "vegetarian": true},
-          {"id": "M083", "name": "Sambar Rice", "price": 70, "category": "Main Course", "vegetarian": true},
-          {"id": "M084", "name": "Peanut Chutney", "price": 20, "category": "Side Dish", "vegetarian": true},
-          {"id": "M085", "name": "Kesari Bath", "price": 35, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M116",
+            "name": "Veg Pulao",
+            "price": 70,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M117",
+            "name": "Butter Chicken",
+            "price": 150,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M118",
+            "name": "Aloo Jeera",
+            "price": 50,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M119",
+            "name": "Plain Paratha (2 pcs)",
+            "price": 35,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M120",
+            "name": "Gulab Jamun (2 pcs)",
+            "price": 30,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Thursday",
         "items": [
-          {"id": "M086", "name": "Rava Dosa", "price": 65, "category": "Main Course", "vegetarian": true},
-          {"id": "M087", "name": "Paneer Dosa", "price": 85, "category": "Main Course", "vegetarian": true},
-          {"id": "M088", "name": "Veg Upma", "price": 45, "category": "Main Course", "vegetarian": true},
-          {"id": "M089", "name": "Coconut Chutney", "price": 20, "category": "Side Dish", "vegetarian": true},
-          {"id": "M090", "name": "Sweet Lassi", "price": 35, "category": "Beverage", "vegetarian": true}
+          {
+            "id": "M121",
+            "name": "Peas Pulao",
+            "price": 65,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M122",
+            "name": "Kadai Paneer",
+            "price": 115,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M123",
+            "name": "Punjabi Kadhi",
+            "price": 55,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M124",
+            "name": "Butter Roti (2 pcs)",
+            "price": 30,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M125",
+            "name": "Onion Salad",
+            "price": 20,
+            "category": "Extras",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Friday",
         "items": [
-          {"id": "M091", "name": "Veg Hyderabadi Biryani", "price": 110, "category": "Main Course", "vegetarian": true},
-          {"id": "M092", "name": "Chicken 65", "price": 100, "category": "Starter", "vegetarian": false},
-          {"id": "M093", "name": "Plain Dosa", "price": 50, "category": "Main Course", "vegetarian": true},
-          {"id": "M094", "name": "Onion Raita", "price": 30, "category": "Side Dish", "vegetarian": true},
-          {"id": "M095", "name": "Payasam", "price": 40, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M126",
+            "name": "Steamed Rice",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M127",
+            "name": "Chicken Curry",
+            "price": 130,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M128",
+            "name": "Rajma Masala",
+            "price": 70,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M129",
+            "name": "Lachha Paratha (2 pcs)",
+            "price": 45,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M130",
+            "name": "Rice Kheer",
+            "price": 35,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Saturday",
         "items": [
-          {"id": "M096", "name": "Chicken Biryani", "price": 150, "category": "Main Course", "vegetarian": false},
-          {"id": "M097", "name": "Ghee Roast Dosa", "price": 80, "category": "Main Course", "vegetarian": true},
-          {"id": "M098", "name": "Mini Idli (8 pcs)", "price": 50, "category": "Starter", "vegetarian": true},
-          {"id": "M099", "name": "Sambar", "price": 30, "category": "Side Dish", "vegetarian": true},
-          {"id": "M100", "name": "Mysore Pak", "price": 35, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M131",
+            "name": "Chicken Biryani",
+            "price": 160,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M132",
+            "name": "Paneer Biryani",
+            "price": 120,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M133",
+            "name": "Mint Raita",
+            "price": 30,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M134",
+            "name": "Chicken Tikka (4 pcs)",
+            "price": 110,
+            "category": "Starter",
+            "vegetarian": false
+          },
+          {
+            "id": "M135",
+            "name": "Phirni",
+            "price": 40,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       },
       {
         "day": "Sunday",
         "items": [
-          {"id": "M101", "name": "South Indian Meals", "price": 130, "category": "Main Course", "vegetarian": true},
-          {"id": "M102", "name": "Egg Dosa", "price": 75, "category": "Main Course", "vegetarian": false},
-          {"id": "M103", "name": "Rasam Rice", "price": 60, "category": "Main Course", "vegetarian": true},
-          {"id": "M104", "name": "Papad (2 pcs)", "price": 15, "category": "Extras", "vegetarian": true},
-          {"id": "M105", "name": "Payasam", "price": 40, "category": "Dessert", "vegetarian": true}
+          {
+            "id": "M136",
+            "name": "Veg Fried Rice",
+            "price": 75,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M137",
+            "name": "Mutton Rogan Josh",
+            "price": 180,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M138",
+            "name": "Dal Panchmel",
+            "price": 65,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M139",
+            "name": "Garlic Naan (2 pcs)",
+            "price": 50,
+            "category": "Bread",
+            "vegetarian": true
+          },
+          {
+            "id": "M140",
+            "name": "Rasgulla (2 pcs)",
+            "price": 30,
+            "category": "Dessert",
+            "vegetarian": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kitchen_id": "K004",
+    "kitchen_name": "South Spice Kitchen",
+    "menu": [
+      {
+        "day": "Monday",
+        "items": [
+          {
+            "id": "M071",
+            "name": "Plain Dosa",
+            "price": 50,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M072",
+            "name": "Idli (3 pcs)",
+            "price": 40,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M073",
+            "name": "Sambar",
+            "price": 30,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M074",
+            "name": "Coconut Chutney",
+            "price": 20,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M075",
+            "name": "Filter Coffee",
+            "price": 25,
+            "category": "Beverage",
+            "vegetarian": true
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "items": [
+          {
+            "id": "M076",
+            "name": "Masala Dosa",
+            "price": 70,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M077",
+            "name": "Medu Vada (2 pcs)",
+            "price": 40,
+            "category": "Starter",
+            "vegetarian": true
+          },
+          {
+            "id": "M078",
+            "name": "Lemon Rice",
+            "price": 60,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M079",
+            "name": "Tomato Chutney",
+            "price": 20,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M080",
+            "name": "Buttermilk",
+            "price": 25,
+            "category": "Beverage",
+            "vegetarian": true
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "items": [
+          {
+            "id": "M081",
+            "name": "Onion Uttapam",
+            "price": 65,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M082",
+            "name": "Curd Rice",
+            "price": 55,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M083",
+            "name": "Sambar Rice",
+            "price": 70,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M084",
+            "name": "Peanut Chutney",
+            "price": 20,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M085",
+            "name": "Kesari Bath",
+            "price": 35,
+            "category": "Dessert",
+            "vegetarian": true
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "items": [
+          {
+            "id": "M086",
+            "name": "Rava Dosa",
+            "price": 65,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M087",
+            "name": "Paneer Dosa",
+            "price": 85,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M088",
+            "name": "Veg Upma",
+            "price": 45,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M089",
+            "name": "Coconut Chutney",
+            "price": 20,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M090",
+            "name": "Sweet Lassi",
+            "price": 35,
+            "category": "Beverage",
+            "vegetarian": true
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "items": [
+          {
+            "id": "M091",
+            "name": "Veg Hyderabadi Biryani",
+            "price": 110,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M092",
+            "name": "Chicken 65",
+            "price": 100,
+            "category": "Starter",
+            "vegetarian": false
+          },
+          {
+            "id": "M093",
+            "name": "Plain Dosa",
+            "price": 50,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M094",
+            "name": "Onion Raita",
+            "price": 30,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M095",
+            "name": "Payasam",
+            "price": 40,
+            "category": "Dessert",
+            "vegetarian": true
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "items": [
+          {
+            "id": "M096",
+            "name": "Chicken Biryani",
+            "price": 150,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M097",
+            "name": "Ghee Roast Dosa",
+            "price": 80,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M098",
+            "name": "Mini Idli (8 pcs)",
+            "price": 50,
+            "category": "Starter",
+            "vegetarian": true
+          },
+          {
+            "id": "M099",
+            "name": "Sambar",
+            "price": 30,
+            "category": "Side Dish",
+            "vegetarian": true
+          },
+          {
+            "id": "M100",
+            "name": "Mysore Pak",
+            "price": 35,
+            "category": "Dessert",
+            "vegetarian": true
+          }
+        ]
+      },
+      {
+        "day": "Sunday",
+        "items": [
+          {
+            "id": "M101",
+            "name": "South Indian Meals",
+            "price": 130,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M102",
+            "name": "Egg Dosa",
+            "price": 75,
+            "category": "Main Course",
+            "vegetarian": false
+          },
+          {
+            "id": "M103",
+            "name": "Rasam Rice",
+            "price": 60,
+            "category": "Main Course",
+            "vegetarian": true
+          },
+          {
+            "id": "M104",
+            "name": "Papad (2 pcs)",
+            "price": 15,
+            "category": "Extras",
+            "vegetarian": true
+          },
+          {
+            "id": "M105",
+            "name": "Payasam",
+            "price": 40,
+            "category": "Dessert",
+            "vegetarian": true
+          }
         ]
       }
     ]
