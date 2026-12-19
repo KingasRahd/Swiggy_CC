@@ -1,2 +1,4 @@
 Backend/.env
 Backend/venv
+Frontend/.env
+Frontend/.env.local

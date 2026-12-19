@@ -4,6 +4,7 @@ import hmac
 import json
 import secrets
 import uuid
+import os
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -15,7 +16,11 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "Data"
 ITERATIONS = 600_000
 app = FastAPI(title="Campus Kitchen API")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5713", "http://127.0.0.1:5713", "http://localhost:5173", "http://127.0.0.1:5173"], allow_methods=["*"], allow_headers=["*"])
+frontend_origin = os.getenv("FRONTEND_ORIGIN", "")
+allowed_origins = ["http://localhost:5713", "http://127.0.0.1:5713", "http://localhost:5173", "http://127.0.0.1:5173"]
+if frontend_origin:
+    allowed_origins.append(frontend_origin)
+app.add_middleware(CORSMiddleware, allow_origins=allowed_origins, allow_origin_regex=r"https://.*\.vercel\.app", allow_methods=["*"], allow_headers=["*"])
 
 def read_data(name: str):
     with (DATA_DIR / name).open("r", encoding="utf-8") as file:
