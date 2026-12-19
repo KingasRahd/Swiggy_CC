@@ -1,1 +1,3 @@
--r Backend/requirements.txt
+fastapi
+uvicorn
+pydantic[email]

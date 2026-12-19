@@ -39,22 +39,47 @@ def kv_request(path: str):
         return json.load(response).get("result")
 
 def read_data(name: str):
-    if name in PERSISTED_FILES and KV_URL and KV_TOKEN:
-        value = kv_request(f"get/{quote(kv_key(name), safe='')}")
-        return json.loads(value) if value else []
+    if name in PERSISTED_FILES:
+        # Use Upstash Redis for persistent data
+        if KV_URL and KV_TOKEN:
+            value = kv_request(
+                f"get/{quote(kv_key(name), safe='')}"
+            )
+            return json.loads(value) if value else []
+
+        # Never fall back to local files in production
+        if os.getenv("VERCEL"):
+            raise HTTPException(
+                status_code=503,
+                detail=(
+                    "Persistent storage is not configured. "
+                    "Please connect Upstash Redis and configure "
+                    "KV_REST_API_URL and KV_REST_API_TOKEN."
+                ),
+            )
+
+    # Local JSON storage for development
     with (DATA_DIR / name).open("r", encoding="utf-8") as file:
         return json.load(file)
 
 def write_data(name: str, data):
-    if name in PERSISTED_FILES and KV_URL and KV_TOKEN:
-        serialized = quote(json.dumps(data, default=str), safe="")
-        kv_request(f"set/{quote(kv_key(name), safe='')}/{serialized}")
-        return
-    if os.getenv("VERCEL") and name in PERSISTED_FILES:
-        raise HTTPException(503, "Persistent storage is not configured")
-    with (DATA_DIR / name).open("w", encoding="utf-8") as file:
-        json.dump(data, file, indent=2, default=str)
+    if name in PERSISTED_FILES:
+        if KV_URL and KV_TOKEN:
+            kv_request(
+                f"set/{quote(kv_key(name), safe='')}/"
+                f"{quote(json.dumps(data), safe='')}"
+            )
+            return
 
+        if os.getenv("VERCEL"):
+            raise HTTPException(
+                status_code=503,
+                detail="Persistent storage is not configured."
+            )
+
+    # Local storage for development
+    with (DATA_DIR / name).open("w", encoding="utf-8") as file:
+        json.dump(data, file, indent=4)
 def hash_password(password: str) -> str:
     salt = secrets.token_bytes(16)
     digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, ITERATIONS)
