@@ -16,7 +16,7 @@ class KitchenOrder(BaseModel):
     kitchen_name: str
     items: list[OrderItem]
     subtotal: float = Field(ge=0)
-    delivery_fee: float = Field(ge=0)
+    delivery_fee: float = Field(ge=0, default=0)
 
 
 class OrderCreate(BaseModel):
@@ -25,6 +25,7 @@ class OrderCreate(BaseModel):
     delivery_date: date
     kitchens: list[KitchenOrder] = Field(min_length=1)
     total_amount: float = Field(ge=0)
+    platform_fee: float = Field(ge=0, default=0)
 
 
 class Order(OrderCreate):
