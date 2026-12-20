@@ -2,7 +2,7 @@
 import base64
 import mimetypes
 
-image_path = "Data/images/2.jpg"
+image_path = "Data/images/4.jpg"
 
 # Detect image format
 mime_type, _ = mimetypes.guess_type(image_path)
