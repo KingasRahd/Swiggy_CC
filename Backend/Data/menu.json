@@ -42,6 +42,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C001",
+            "name": "Steamed Rice Thali",
+            "includes": "Steamed Rice + Dal Tadka + Gulab Jamun (2 pcs)",
+            "original_price": 105,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M001",
+              "M003",
+              "M005"
+            ]
+          },
+          {
+            "id": "C002",
+            "name": "Chicken Curry Feast Box",
+            "includes": "Chicken Curry + Dal Tadka + Gulab Jamun (2 pcs)",
+            "original_price": 174,
+            "price": 149,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M002",
+              "M003",
+              "M005"
+            ]
+          },
+          {
+            "id": "C003",
+            "name": "Dal Tadka Quick Bite",
+            "includes": "Dal Tadka + Steamed Rice + Aloo Bhujia",
+            "original_price": 115,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M003",
+              "M001",
+              "M004"
+            ]
+          }
         ]
       },
       {
@@ -83,6 +127,50 @@
             "category": "Side Dish",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C004",
+            "name": "Paneer Butter Masala Meal Box",
+            "includes": "Paneer Butter Masala + Butter Roti (2 pcs) + Boondi Raita",
+            "original_price": 154,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M007",
+              "M009",
+              "M010"
+            ]
+          },
+          {
+            "id": "C005",
+            "name": "Jeera Rice Special Combo",
+            "includes": "Jeera Rice + Butter Roti (2 pcs) + Boondi Raita",
+            "original_price": 100,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M006",
+              "M009",
+              "M010"
+            ]
+          },
+          {
+            "id": "C006",
+            "name": "Butter Roti (2 pcs) Snack Box",
+            "includes": "Butter Roti (2 pcs) + Jeera Rice + Dal Fry",
+            "original_price": 110,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M009",
+              "M006",
+              "M008"
+            ]
+          }
         ]
       },
       {
@@ -122,6 +210,50 @@
             "price": 15,
             "category": "Extras",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C007",
+            "name": "Steamed Rice Ghar Thali",
+            "includes": "Steamed Rice + Masoor Dal + Mixed Vegetable Sabzi",
+            "original_price": 125,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M011",
+              "M013",
+              "M014"
+            ]
+          },
+          {
+            "id": "C008",
+            "name": "Egg Curry Big Meal",
+            "includes": "Egg Curry + Mixed Vegetable Sabzi + Steamed Rice",
+            "original_price": 175,
+            "price": 149,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M012",
+              "M014",
+              "M011"
+            ]
+          },
+          {
+            "id": "C009",
+            "name": "Papad (2 pcs) Pocket Meal",
+            "includes": "Papad (2 pcs) + Steamed Rice + Masoor Dal",
+            "original_price": 90,
+            "price": 69,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M015",
+              "M011",
+              "M013"
+            ]
           }
         ]
       },
@@ -164,6 +296,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C010",
+            "name": "Chicken Masala Feast Plate",
+            "includes": "Chicken Masala + Butter Roti (2 pcs) + Plain Curd",
+            "original_price": 169,
+            "price": 149,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M017",
+              "M019",
+              "M018"
+            ]
+          },
+          {
+            "id": "C011",
+            "name": "Veg Pulao Deluxe Meal",
+            "includes": "Veg Pulao + Butter Roti (2 pcs) + Plain Curd",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M016",
+              "M019",
+              "M018"
+            ]
+          },
+          {
+            "id": "C012",
+            "name": "Carrot Halwa Tiffin Combo",
+            "includes": "Carrot Halwa + Chicken Masala + Butter Roti (2 pcs)",
+            "original_price": 184,
+            "price": 149,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M020",
+              "M017",
+              "M019"
+            ]
+          }
         ]
       },
       {
@@ -203,6 +379,50 @@
             "price": 30,
             "category": "Dessert",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C013",
+            "name": "Steamed Rice Deluxe Pack",
+            "includes": "Steamed Rice + Chana Dal + Rasgulla (2 pcs)",
+            "original_price": 110,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M021",
+              "M023",
+              "M025"
+            ]
+          },
+          {
+            "id": "C014",
+            "name": "Fish Curry Value Combo",
+            "includes": "Fish Curry + Chana Dal + Rasgulla (2 pcs)",
+            "original_price": 190,
+            "price": 159,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M022",
+              "M023",
+              "M025"
+            ]
+          },
+          {
+            "id": "C015",
+            "name": "Chana Dal Starter Pack",
+            "includes": "Chana Dal + Steamed Rice + Aloo Gobi",
+            "original_price": 130,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M023",
+              "M021",
+              "M024"
+            ]
           }
         ]
       },
@@ -245,6 +465,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C016",
+            "name": "Chicken 65 Family Box",
+            "includes": "Chicken 65 + Chicken Biryani + Raita",
+            "original_price": 259,
+            "price": 229,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M029",
+              "M026",
+              "M028"
+            ]
+          },
+          {
+            "id": "C017",
+            "name": "Veg Biryani Combo Pack",
+            "includes": "Veg Biryani + Chicken 65 + Raita",
+            "original_price": 220,
+            "price": 189,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M027",
+              "M029",
+              "M028"
+            ]
+          },
+          {
+            "id": "C018",
+            "name": "Raita Mini Meal",
+            "includes": "Raita + Veg Biryani + Gulab Jamun (2 pcs)",
+            "original_price": 160,
+            "price": 129,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M028",
+              "M027",
+              "M030"
+            ]
+          }
         ]
       },
       {
@@ -286,36 +550,51 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C019",
+            "name": "Steamed Rice Special Thali",
+            "includes": "Steamed Rice + Paneer Bhurji + Kheer",
+            "original_price": 155,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M031",
+              "M034",
+              "M035"
+            ]
+          },
+          {
+            "id": "C020",
+            "name": "Mutton Curry Combo",
+            "includes": "Mutton Curry + Dal Makhani + Kheer",
+            "original_price": 239,
+            "price": 199,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M032",
+              "M033",
+              "M035"
+            ]
+          },
+          {
+            "id": "C021",
+            "name": "Dal Makhani Light Combo",
+            "includes": "Dal Makhani + Steamed Rice + Paneer Bhurji",
+            "original_price": 175,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M033",
+              "M031",
+              "M034"
+            ]
+          }
         ]
-      }
-    ],
-    "combos": [
-      {
-        "id": "C001",
-        "name": "Chicken Biryani Combo",
-        "includes": "Chicken Biryani + Raita + Gulab Jamun",
-        "original_price": 210,
-        "price": 179,
-        "category": "Combo",
-        "vegetarian": false
-      },
-      {
-        "id": "C002",
-        "name": "Veg Thali Combo",
-        "includes": "Paneer Butter Masala + Butter Roti (2 pcs) + Jeera Rice",
-        "original_price": 180,
-        "price": 159,
-        "category": "Combo",
-        "vegetarian": true
-      },
-      {
-        "id": "C003",
-        "name": "Chicken Curry Combo",
-        "includes": "Chicken Curry + Steamed Rice + Dal Tadka",
-        "original_price": 195,
-        "price": 169,
-        "category": "Combo",
-        "vegetarian": false
       }
     ]
   },
@@ -361,6 +640,50 @@
             "category": "Side Dish",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C022",
+            "name": "Steamed Rice Thali",
+            "includes": "Steamed Rice + Chapati (4 pcs) + Cucumber Salad",
+            "original_price": 95,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M038",
+              "M036",
+              "M039"
+            ]
+          },
+          {
+            "id": "C023",
+            "name": "Rajma Masala Feast Box",
+            "includes": "Rajma Masala + Chapati (4 pcs) + Cucumber Salad",
+            "original_price": 130,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M037",
+              "M036",
+              "M039"
+            ]
+          },
+          {
+            "id": "C024",
+            "name": "Plain Curd Quick Bite",
+            "includes": "Plain Curd + Steamed Rice + Chapati (4 pcs)",
+            "original_price": 95,
+            "price": 79,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M040",
+              "M038",
+              "M036"
+            ]
+          }
         ]
       },
       {
@@ -401,6 +724,50 @@
             "price": 30,
             "category": "Dessert",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C025",
+            "name": "Aloo Dum Meal Box",
+            "includes": "Aloo Dum + Luchi (4 pcs) + Begun Bhaja",
+            "original_price": 134,
+            "price": 119,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M042",
+              "M041",
+              "M044"
+            ]
+          },
+          {
+            "id": "C026",
+            "name": "Luchi (4 pcs) Quick Bite",
+            "includes": "Luchi (4 pcs) + Aloo Dum + Cholar Dal",
+            "original_price": 144,
+            "price": 119,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M041",
+              "M042",
+              "M043"
+            ]
+          },
+          {
+            "id": "C027",
+            "name": "Rosogolla (2 pcs) Snack Box",
+            "includes": "Rosogolla (2 pcs) + Aloo Dum + Luchi (4 pcs)",
+            "original_price": 129,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M045",
+              "M042",
+              "M041"
+            ]
           }
         ]
       },
@@ -443,6 +810,50 @@
             "category": "Extras",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C028",
+            "name": "Steamed Rice Ghar Thali",
+            "includes": "Steamed Rice + Moong Dal + Aloo Posto",
+            "original_price": 135,
+            "price": 119,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M046",
+              "M048",
+              "M049"
+            ]
+          },
+          {
+            "id": "C029",
+            "name": "Bengali Chicken Curry Big Meal",
+            "includes": "Bengali Chicken Curry + Aloo Posto + Steamed Rice",
+            "original_price": 210,
+            "price": 179,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M047",
+              "M049",
+              "M046"
+            ]
+          },
+          {
+            "id": "C030",
+            "name": "Papad (2 pcs) Pocket Meal",
+            "includes": "Papad (2 pcs) + Steamed Rice + Moong Dal",
+            "original_price": 95,
+            "price": 79,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M050",
+              "M046",
+              "M048"
+            ]
+          }
         ]
       },
       {
@@ -483,6 +894,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C031",
+            "name": "Vegetable Khichdi Feast Plate",
+            "includes": "Vegetable Khichdi + Papad (2 pcs) + Payesh",
+            "original_price": 135,
+            "price": 119,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M051",
+              "M054",
+              "M055"
+            ]
+          },
+          {
+            "id": "C032",
+            "name": "Papad (2 pcs) Pocket Meal",
+            "includes": "Papad (2 pcs) + Vegetable Khichdi + Tomato Chutney",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M054",
+              "M051",
+              "M053"
+            ]
+          },
+          {
+            "id": "C033",
+            "name": "Begun Bhaja Tiffin Combo",
+            "includes": "Begun Bhaja + Vegetable Khichdi + Papad (2 pcs)",
+            "original_price": 130,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M052",
+              "M051",
+              "M054"
+            ]
+          }
         ]
       },
       {
@@ -522,6 +977,50 @@
             "price": 25,
             "category": "Side Dish",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C034",
+            "name": "Steamed Rice Deluxe Pack",
+            "includes": "Steamed Rice + Green Salad + Fish Curry (Rohu)",
+            "original_price": 195,
+            "price": 179,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M056",
+              "M060",
+              "M057"
+            ]
+          },
+          {
+            "id": "C035",
+            "name": "Fish Curry (Rohu) Value Combo",
+            "includes": "Fish Curry (Rohu) + Green Salad + Masoor Dal",
+            "original_price": 190,
+            "price": 159,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M057",
+              "M060",
+              "M058"
+            ]
+          },
+          {
+            "id": "C036",
+            "name": "Green Salad Starter Pack",
+            "includes": "Green Salad + Steamed Rice + Masoor Dal",
+            "original_price": 100,
+            "price": 79,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M060",
+              "M056",
+              "M058"
+            ]
           }
         ]
       },
@@ -565,6 +1064,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C037",
+            "name": "Paneer Chilli Family Box",
+            "includes": "Paneer Chilli + Chilli Chicken + Manchurian Gravy",
+            "original_price": 284,
+            "price": 259,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M063",
+              "M062",
+              "M064"
+            ]
+          },
+          {
+            "id": "C038",
+            "name": "Veg Fried Rice Combo Pack",
+            "includes": "Veg Fried Rice + Paneer Chilli + Manchurian Gravy",
+            "original_price": 240,
+            "price": 199,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M061",
+              "M063",
+              "M064"
+            ]
+          },
+          {
+            "id": "C039",
+            "name": "Manchurian Gravy Mini Meal",
+            "includes": "Manchurian Gravy + Veg Fried Rice + Vanilla Custard",
+            "original_price": 175,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M064",
+              "M061",
+              "M065"
+            ]
+          }
         ]
       },
       {
@@ -606,36 +1149,51 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C040",
+            "name": "Steamed Rice Special Thali",
+            "includes": "Steamed Rice + Shukto + Mishti Doi",
+            "original_price": 125,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M066",
+              "M068",
+              "M070"
+            ]
+          },
+          {
+            "id": "C041",
+            "name": "Mutton Kosha Combo",
+            "includes": "Mutton Kosha + Moong Dal + Mishti Doi",
+            "original_price": 234,
+            "price": 199,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M067",
+              "M069",
+              "M070"
+            ]
+          },
+          {
+            "id": "C042",
+            "name": "Moong Dal Light Combo",
+            "includes": "Moong Dal + Steamed Rice + Shukto",
+            "original_price": 130,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M069",
+              "M066",
+              "M068"
+            ]
+          }
         ]
-      }
-    ],
-    "combos": [
-      {
-        "id": "C004",
-        "name": "Bengali Fish Combo",
-        "includes": "Fish Curry (Rohu) + Steamed Rice + Rosogolla",
-        "original_price": 200,
-        "price": 175,
-        "category": "Combo",
-        "vegetarian": false
-      },
-      {
-        "id": "C005",
-        "name": "Rajma Chawal Combo",
-        "includes": "Rajma Masala + Steamed Rice + Plain Curd",
-        "original_price": 140,
-        "price": 119,
-        "category": "Combo",
-        "vegetarian": true
-      },
-      {
-        "id": "C006",
-        "name": "Chilli Chicken Combo",
-        "includes": "Chilli Chicken + Veg Fried Rice + Vanilla Custard",
-        "original_price": 245,
-        "price": 215,
-        "category": "Combo",
-        "vegetarian": false
       }
     ]
   },
@@ -681,6 +1239,50 @@
             "category": "Beverage",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C043",
+            "name": "Jeera Rice Thali",
+            "includes": "Jeera Rice + Butter Naan (2 pcs) + Dal Makhani",
+            "original_price": 150,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M106",
+              "M109",
+              "M108"
+            ]
+          },
+          {
+            "id": "C044",
+            "name": "Punjabi Chole Feast Box",
+            "includes": "Punjabi Chole + Butter Naan (2 pcs) + Dal Makhani",
+            "original_price": 185,
+            "price": 159,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M107",
+              "M109",
+              "M108"
+            ]
+          },
+          {
+            "id": "C045",
+            "name": "Lassi Quick Bite",
+            "includes": "Lassi + Jeera Rice + Butter Naan (2 pcs)",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M110",
+              "M106",
+              "M109"
+            ]
+          }
         ]
       },
       {
@@ -720,6 +1322,50 @@
             "price": 30,
             "category": "Side Dish",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C046",
+            "name": "Shahi Paneer Meal Box",
+            "includes": "Shahi Paneer + Tandoori Roti (2 pcs) + Boondi Raita",
+            "original_price": 180,
+            "price": 159,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M112",
+              "M114",
+              "M115"
+            ]
+          },
+          {
+            "id": "C047",
+            "name": "Steamed Rice Special Combo",
+            "includes": "Steamed Rice + Tandoori Roti (2 pcs) + Boondi Raita",
+            "original_price": 100,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M111",
+              "M114",
+              "M115"
+            ]
+          },
+          {
+            "id": "C048",
+            "name": "Tandoori Roti (2 pcs) Snack Box",
+            "includes": "Tandoori Roti (2 pcs) + Steamed Rice + Dal Tadka",
+            "original_price": 115,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M114",
+              "M111",
+              "M113"
+            ]
           }
         ]
       },
@@ -762,6 +1408,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C049",
+            "name": "Veg Pulao Ghar Thali",
+            "includes": "Veg Pulao + Plain Paratha (2 pcs) + Aloo Jeera",
+            "original_price": 155,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M116",
+              "M119",
+              "M118"
+            ]
+          },
+          {
+            "id": "C050",
+            "name": "Butter Chicken Big Meal",
+            "includes": "Butter Chicken + Plain Paratha (2 pcs) + Aloo Jeera",
+            "original_price": 224,
+            "price": 189,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M117",
+              "M119",
+              "M118"
+            ]
+          },
+          {
+            "id": "C051",
+            "name": "Gulab Jamun (2 pcs) Pocket Meal",
+            "includes": "Gulab Jamun (2 pcs) + Veg Pulao + Plain Paratha (2 pcs)",
+            "original_price": 135,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M120",
+              "M116",
+              "M119"
+            ]
+          }
         ]
       },
       {
@@ -803,6 +1493,50 @@
             "category": "Extras",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C052",
+            "name": "Kadai Paneer Feast Plate",
+            "includes": "Kadai Paneer + Butter Roti (2 pcs) + Punjabi Kadhi",
+            "original_price": 194,
+            "price": 169,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M122",
+              "M124",
+              "M123"
+            ]
+          },
+          {
+            "id": "C053",
+            "name": "Peas Pulao Deluxe Meal",
+            "includes": "Peas Pulao + Butter Roti (2 pcs) + Onion Salad",
+            "original_price": 115,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M121",
+              "M124",
+              "M125"
+            ]
+          },
+          {
+            "id": "C054",
+            "name": "Butter Roti (2 pcs) Tiffin Combo",
+            "includes": "Butter Roti (2 pcs) + Kadai Paneer + Onion Salad",
+            "original_price": 159,
+            "price": 129,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M124",
+              "M122",
+              "M125"
+            ]
+          }
         ]
       },
       {
@@ -842,6 +1576,50 @@
             "price": 35,
             "category": "Dessert",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C055",
+            "name": "Steamed Rice Deluxe Pack",
+            "includes": "Steamed Rice + Lachha Paratha (2 pcs) + Rajma Masala",
+            "original_price": 155,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M126",
+              "M129",
+              "M128"
+            ]
+          },
+          {
+            "id": "C056",
+            "name": "Chicken Curry Value Combo",
+            "includes": "Chicken Curry + Lachha Paratha (2 pcs) + Rajma Masala",
+            "original_price": 245,
+            "price": 209,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M127",
+              "M129",
+              "M128"
+            ]
+          },
+          {
+            "id": "C057",
+            "name": "Rice Kheer Starter Pack",
+            "includes": "Rice Kheer + Steamed Rice + Lachha Paratha (2 pcs)",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M130",
+              "M126",
+              "M129"
+            ]
           }
         ]
       },
@@ -885,6 +1663,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C058",
+            "name": "Chicken Tikka (4 pcs) Family Box",
+            "includes": "Chicken Tikka (4 pcs) + Chicken Biryani + Mint Raita",
+            "original_price": 278,
+            "price": 249,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M134",
+              "M131",
+              "M133"
+            ]
+          },
+          {
+            "id": "C059",
+            "name": "Paneer Biryani Combo Pack",
+            "includes": "Paneer Biryani + Chicken Tikka (4 pcs) + Mint Raita",
+            "original_price": 249,
+            "price": 209,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M132",
+              "M134",
+              "M133"
+            ]
+          },
+          {
+            "id": "C060",
+            "name": "Mint Raita Mini Meal",
+            "includes": "Mint Raita + Paneer Biryani + Phirni",
+            "original_price": 190,
+            "price": 149,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M133",
+              "M132",
+              "M135"
+            ]
+          }
         ]
       },
       {
@@ -926,36 +1748,51 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C061",
+            "name": "Veg Fried Rice Special Thali",
+            "includes": "Veg Fried Rice + Garlic Naan (2 pcs) + Dal Panchmel",
+            "original_price": 190,
+            "price": 169,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M136",
+              "M139",
+              "M138"
+            ]
+          },
+          {
+            "id": "C062",
+            "name": "Mutton Rogan Josh Combo",
+            "includes": "Mutton Rogan Josh + Garlic Naan (2 pcs) + Dal Panchmel",
+            "original_price": 280,
+            "price": 239,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M137",
+              "M139",
+              "M138"
+            ]
+          },
+          {
+            "id": "C063",
+            "name": "Rasgulla (2 pcs) Light Combo",
+            "includes": "Rasgulla (2 pcs) + Veg Fried Rice + Garlic Naan (2 pcs)",
+            "original_price": 155,
+            "price": 119,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M140",
+              "M136",
+              "M139"
+            ]
+          }
         ]
-      }
-    ],
-    "combos": [
-      {
-        "id": "C007",
-        "name": "Butter Chicken Combo",
-        "includes": "Butter Chicken + Butter Naan (2 pcs) + Lassi",
-        "original_price": 225,
-        "price": 199,
-        "category": "Combo",
-        "vegetarian": false
-      },
-      {
-        "id": "C008",
-        "name": "Shahi Paneer Combo",
-        "includes": "Shahi Paneer + Tandoori Roti (2 pcs) + Boondi Raita",
-        "original_price": 180,
-        "price": 159,
-        "category": "Combo",
-        "vegetarian": true
-      },
-      {
-        "id": "C009",
-        "name": "Biryani Feast Combo",
-        "includes": "Chicken Biryani + Mint Raita + Phirni",
-        "original_price": 230,
-        "price": 199,
-        "category": "Combo",
-        "vegetarian": false
       }
     ]
   },
@@ -1001,6 +1838,50 @@
             "category": "Beverage",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C064",
+            "name": "Idli (3 pcs) Thali",
+            "includes": "Idli (3 pcs) + Coconut Chutney + Filter Coffee",
+            "original_price": 85,
+            "price": 79,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M072",
+              "M074",
+              "M075"
+            ]
+          },
+          {
+            "id": "C065",
+            "name": "Plain Dosa Feast Box",
+            "includes": "Plain Dosa + Coconut Chutney + Filter Coffee",
+            "original_price": 95,
+            "price": 79,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M071",
+              "M074",
+              "M075"
+            ]
+          },
+          {
+            "id": "C066",
+            "name": "Coconut Chutney Quick Bite",
+            "includes": "Coconut Chutney + Idli (3 pcs) + Sambar",
+            "original_price": 90,
+            "price": 69,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M074",
+              "M072",
+              "M073"
+            ]
+          }
         ]
       },
       {
@@ -1042,6 +1923,50 @@
             "category": "Beverage",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C067",
+            "name": "Masala Dosa Meal Box",
+            "includes": "Masala Dosa + Medu Vada (2 pcs) + Tomato Chutney",
+            "original_price": 125,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M076",
+              "M077",
+              "M079"
+            ]
+          },
+          {
+            "id": "C068",
+            "name": "Medu Vada (2 pcs) Special Combo",
+            "includes": "Medu Vada (2 pcs) + Lemon Rice + Tomato Chutney",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M077",
+              "M078",
+              "M079"
+            ]
+          },
+          {
+            "id": "C069",
+            "name": "Tomato Chutney Snack Box",
+            "includes": "Tomato Chutney + Lemon Rice + Buttermilk",
+            "original_price": 105,
+            "price": 79,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M079",
+              "M078",
+              "M080"
+            ]
+          }
         ]
       },
       {
@@ -1082,6 +2007,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C070",
+            "name": "Sambar Rice Ghar Thali",
+            "includes": "Sambar Rice + Peanut Chutney + Kesari Bath",
+            "original_price": 125,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M083",
+              "M084",
+              "M085"
+            ]
+          },
+          {
+            "id": "C071",
+            "name": "Curd Rice Big Meal",
+            "includes": "Curd Rice + Peanut Chutney + Kesari Bath",
+            "original_price": 110,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M082",
+              "M084",
+              "M085"
+            ]
+          },
+          {
+            "id": "C072",
+            "name": "Onion Uttapam Deluxe Pack",
+            "includes": "Onion Uttapam + Peanut Chutney + Kesari Bath",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M081",
+              "M084",
+              "M085"
+            ]
+          }
         ]
       },
       {
@@ -1121,6 +2090,50 @@
             "price": 35,
             "category": "Beverage",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C073",
+            "name": "Veg Upma Feast Plate",
+            "includes": "Veg Upma + Coconut Chutney + Sweet Lassi",
+            "original_price": 100,
+            "price": 89,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M088",
+              "M089",
+              "M090"
+            ]
+          },
+          {
+            "id": "C074",
+            "name": "Rava Dosa Deluxe Meal",
+            "includes": "Rava Dosa + Coconut Chutney + Sweet Lassi",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M086",
+              "M089",
+              "M090"
+            ]
+          },
+          {
+            "id": "C075",
+            "name": "Paneer Dosa Family Box",
+            "includes": "Paneer Dosa + Coconut Chutney + Sweet Lassi",
+            "original_price": 140,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M087",
+              "M089",
+              "M090"
+            ]
           }
         ]
       },
@@ -1164,6 +2177,50 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C076",
+            "name": "Veg Hyderabadi Biryani Deluxe Pack",
+            "includes": "Veg Hyderabadi Biryani + Chicken 65 + Onion Raita",
+            "original_price": 224,
+            "price": 199,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M091",
+              "M092",
+              "M094"
+            ]
+          },
+          {
+            "id": "C077",
+            "name": "Plain Dosa Combo Pack",
+            "includes": "Plain Dosa + Chicken 65 + Onion Raita",
+            "original_price": 175,
+            "price": 149,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M093",
+              "M092",
+              "M094"
+            ]
+          },
+          {
+            "id": "C078",
+            "name": "Onion Raita Starter Pack",
+            "includes": "Onion Raita + Plain Dosa + Payasam",
+            "original_price": 120,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M094",
+              "M093",
+              "M095"
+            ]
+          }
         ]
       },
       {
@@ -1204,6 +2261,50 @@
             "price": 35,
             "category": "Dessert",
             "vegetarian": true
+          }
+        ],
+        "combos": [
+          {
+            "id": "C079",
+            "name": "Mini Idli (8 pcs) Family Box",
+            "includes": "Mini Idli (8 pcs) + Chicken Biryani + Sambar",
+            "original_price": 219,
+            "price": 199,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M098",
+              "M096",
+              "M099"
+            ]
+          },
+          {
+            "id": "C080",
+            "name": "Ghee Roast Dosa Combo Pack",
+            "includes": "Ghee Roast Dosa + Mini Idli (8 pcs) + Sambar",
+            "original_price": 160,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M097",
+              "M098",
+              "M099"
+            ]
+          },
+          {
+            "id": "C081",
+            "name": "Sambar Mini Meal",
+            "includes": "Sambar + Ghee Roast Dosa + Mysore Pak",
+            "original_price": 145,
+            "price": 119,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M099",
+              "M097",
+              "M100"
+            ]
           }
         ]
       },
@@ -1246,36 +2347,51 @@
             "category": "Dessert",
             "vegetarian": true
           }
+        ],
+        "combos": [
+          {
+            "id": "C082",
+            "name": "Rasam Rice Special Thali",
+            "includes": "Rasam Rice + Papad (2 pcs) + Payasam",
+            "original_price": 115,
+            "price": 99,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M103",
+              "M104",
+              "M105"
+            ]
+          },
+          {
+            "id": "C083",
+            "name": "Egg Dosa Combo",
+            "includes": "Egg Dosa + Papad (2 pcs) + Payasam",
+            "original_price": 130,
+            "price": 109,
+            "category": "Combo",
+            "vegetarian": false,
+            "item_ids": [
+              "M102",
+              "M104",
+              "M105"
+            ]
+          },
+          {
+            "id": "C084",
+            "name": "South Indian Meals Meal Box",
+            "includes": "South Indian Meals + Papad (2 pcs) + Payasam",
+            "original_price": 174,
+            "price": 139,
+            "category": "Combo",
+            "vegetarian": true,
+            "item_ids": [
+              "M101",
+              "M104",
+              "M105"
+            ]
+          }
         ]
-      }
-    ],
-    "combos": [
-      {
-        "id": "C010",
-        "name": "Masala Dosa Combo",
-        "includes": "Masala Dosa + Medu Vada (2 pcs) + Filter Coffee",
-        "original_price": 135,
-        "price": 119,
-        "category": "Combo",
-        "vegetarian": true
-      },
-      {
-        "id": "C011",
-        "name": "Chicken Biryani Combo",
-        "includes": "Chicken Biryani + Onion Raita + Payasam",
-        "original_price": 220,
-        "price": 195,
-        "category": "Combo",
-        "vegetarian": false
-      },
-      {
-        "id": "C012",
-        "name": "South Indian Meals Combo",
-        "includes": "South Indian Meals + Papad (2 pcs) + Payasam",
-        "original_price": 185,
-        "price": 165,
-        "category": "Combo",
-        "vegetarian": true
       }
     ]
   }
